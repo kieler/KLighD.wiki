@@ -28,7 +28,7 @@ https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kiel
   * make sure to avoid any dependency on `edu.umd.cs.piccolo@...-SNAPSHOT`, instead have the required (release) version contained
   * make sure the root pom doesn't reference any snapshot repos (esp. on Jenkins)
 
-* on https://github.com/kieler/KLighD/releases create release via `Draft a new release`
-  * add the link to the `gh-pages`-based online p2 repository
+* on https://github.com/kieler/KLighD/releases create a release via `Draft a new release`
+  * provide name and add a link to the `gh-pages`-based online p2 repository
   * upload zipped p2 update site named as `KLighD-vx.y.z.zip` containing the same artifacts pushed to `gh-pages`, taken e.g. from Jenkins release branch build -> _workspace_ -> `build/de.cau.cs.kieler.klighd.repository/target/de.cau.cs.kieler.klighd.repository-....zip` 
   * add some release notes
