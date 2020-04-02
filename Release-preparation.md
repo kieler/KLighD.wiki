@@ -20,7 +20,7 @@ https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kiel
 `git clone --single-branch --branch gh-pages git@github.com:kieler/KLighD.git <nameOfRepoClone>`
 
 * create folder `v...` and copy p2 artifacts in there, see previous release artifacts for reference
-* added release folder to `compositeContent.xml` and `compositeArtifacts.xml`, increase value `size` of children, update timestamp e.g. by means of https://www.epochconverter.com/
+* add release folder to `compositeContent.xml` and `compositeArtifacts.xml`, increase value `size` of children, update timestamp e.g. by means of https://www.epochconverter.com/
 * stage, commit, and push changes, check https://github.com/kieler/KLighD/deployments for the successful deployment
 * to be completed here: how to deploy m2 artifacts into compound m2 repo in `./repo/`
   * download archived artifacts of `./klighd/` (m2) from Jenkins or use locally built artifacts (be consistent with the p2 artifacts)
