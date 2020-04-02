@@ -10,7 +10,8 @@ https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kiel
 * check version numbers in property definitions of '...klighd.repository/pom.xml', see
 https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L62-L67
 * run a local `mvn clean deploy` build, maybe with `-Dmaven.test.skip=true` in the first place
-* push release branch to GitHub
+  * keep in mind that KLighD build is a Tycho build and most of the tests are Tycho Surefire tests that are _not_ run by `mvn test` or `mvn package`, but only with `mvn verify`, `mvn install`, or `mvn deploy`
+* push the release branch to GitHub
    (make sure as far as possible to not run any other branch build in parallel, will harm the UI tests)
 
 * let Jenkins build again and download _workspace_ -> `build/de.cau.cs.kieler.klighd.repository/target/de.cau.cs.kieler.klighd.repository-....zip`, alternative use locally build artifacts
