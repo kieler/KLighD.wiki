@@ -7,6 +7,8 @@ depends on distribution repo definition in root pom, see https://github.com/kiel
 https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.targetplatform/de.cau.cs.kieler.klighd.targetplatform.target#L23
 and
 https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.repository/category.xml#L56-L62
+and
+https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L47-L61
 * check version numbers in property definitions of '...klighd.repository/pom.xml', see
 https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L62-L67
 * run a local `mvn clean deploy` build, maybe with `-Dmaven.test.skip=true` in the first place
