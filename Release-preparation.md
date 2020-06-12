@@ -1,6 +1,7 @@
 Notes on how to prepare a release:
 
-* run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="1.1.0.vyyyymmdd"`
+* check out the version that should be the new release on a new local branch named `releases-YYYY-MM-x.y.z`
+* run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z.vyyyymmdd"`
 * check archiveArtifacts folder in JenkinsFile, need to be `updatesite` (p2) and `klighd` (m2) for releases (`klighd-snapshots` (m2) for nightly), see https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/Jenkinsfile#L54-L63,
 depends on distribution repo definition in root pom, see https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/pom.xml#L113-L122
 * make sure that target platform versions and referenced p2 update sites are in sync, like
@@ -35,3 +36,4 @@ https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kiel
   * provide name and add a link to the `gh-pages`-based online p2 repository
   * upload zipped p2 update site named as `KLighD-vx.y.z.zip` containing the same artifacts pushed to `gh-pages`, taken e.g. from Jenkins release branch build -> _workspace_ -> `build/de.cau.cs.kieler.klighd.repository/target/de.cau.cs.kieler.klighd.repository-....zip` 
   * add some release notes
+* after the sucessfull release, on the master run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z+1.qualifier"` and push that to origin.
