@@ -66,6 +66,5 @@ KLighD diagram synthesis shown at **[XtextCon
 **Incorporated Technologies**
 
 -   [The KRendering Notation Model](The_KRendering_Notation_Model)
--   [Infrastructure for Meta Layout
-    (KIML)](Infrastructure_for_Meta_Layout_KIML_)
+-   [The Eclipse Layout Kernel (ELK)](https://www.eclipse.org/elk/)
 -   [Piccolo 2D](http://www.piccolo2d.org)
