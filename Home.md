@@ -1,4 +1,4 @@
-Welcome to the KLighD wiki!
+_Please see the [Quick Start Guide](getting-started) for setup instructions._
 
  * [Instructions on how to prepare and publish a release](Release-preparation) 
 
@@ -32,11 +32,6 @@ For details on the objectives of our KLighD framework have a look at the
 above mentioned publication Just Model! – Putting Automatic Synthesis of
 Node-Link-Diagrams into Practice (Sec. I, III, & V) first.
 
-Getting Started
-===============
-
-
-  
 Related Publications:
 
 -   Christian Schneider, Miro Spönemann, and Reinhard von Hanxleden.
@@ -68,8 +63,7 @@ KLighD diagram synthesis shown at **[XtextCon
 2015](http://xtextcon.org/)** as well as the test model from
 [here](attachments/328115/12255233.zip)!
 
-Incorporated Technologies
--------------------------
+**Incorporated Technologies**
 
 -   [The KRendering Notation Model](The_KRendering_Notation_Model)
 -   [Infrastructure for Meta Layout
