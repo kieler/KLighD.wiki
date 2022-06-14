@@ -1,6 +1,6 @@
 # First Steps 
 
-* [What is KLightD?](https://github.com/kieler/KLighD/wiki)
+* [What is KLighD?](https://github.com/kieler/KLighD/wiki)
 * [Download & Setup](https://github.com/kieler/KLighD/wiki/Getting-Started)
 * [Lightweight Diagrams Tutorial](https://github.com/kieler/KLighD/wiki/Lightweight-Diagrams-Tutorial)
 * [KGraph Text Overview](https://github.com/kieler/KLighD/wiki/KGraph-Text-(KGT))
