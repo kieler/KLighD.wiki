@@ -1,20 +1,12 @@
-<div class="header reader-header reader-show-element"><h1 class="reader-title">Lightweight Diagrams (KLighD) - Tutorials</h1>
-      <div class="credits reader-credits">Unbekannter Benutzer (cds)</div>
-      <div class="meta-data">
-        <div class="reader-estimated-time" dir="ltr">15-18 Minuten</div>
-      </div>
-    </div>
-
-    <hr>
-
-    <div class="content">
-      <div class="moz-reader-content reader-show-element"><div id="readability-page-1" class="page"><div id="main-content">
-                           
-        <p>KIELER Lightweight Diagrams (KLighD) allows you to develop 
+<p>KIELER Lightweight Diagrams (KLighD) allows you to develop 
 visualizations for data structures quite easily. In this tutorial, we 
 will install Eclipse and all the necessary components to develop KLighD 
 visualizations before moving on to actually develop a visualization of a
- state machine:</p><p><span><img draggable="false" src="https://rtsys.informatik.uni-kiel.de/confluence/download/attachments/10751615/result_3.png?version=1&amp;modificationDate=1428672750000&amp;api=v2" data-image-src="/confluence/download/attachments/10751615/result_3.png?version=1&amp;modificationDate=1428672750000&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="10977425" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="result_3.png" data-base-url="https://rtsys.informatik.uni-kiel.de/confluence" data-linked-resource-content-type="image/png" data-linked-resource-container-id="10751615" data-linked-resource-container-version="25" width="500"></span></p><h2 id="LightweightDiagrams(KLighD)-Preliminaries">Preliminaries</h2><p>There's
+ state machine:
+
+![](attachments/result_3.png)
+
+Preliminaries">Preliminaries</h2><p>There's
  a few things to do before we dive into the tutorial itself. For 
 example, to do Eclipse programming, you will have to get your hands on 
 an Eclipse installation first. Read through the following sections to 
@@ -203,55 +195,7 @@ Programming the Visualization
 
 We will now start filling in the synthesis skeleton, so open the TuringMachineDiagramSynthesis class:
 
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-16
-
-17
-
-18
-
-19
-
-20
-
-21
-
-22
-
-23
-
-24
-	
-
+```
 class TuringMachineDiagramSynthesis extends AbstractDiagramSynthesis<TuringMachine> {
 
     @Inject extension KNodeExtensions
@@ -281,6 +225,7 @@ class TuringMachineDiagramSynthesis extends AbstractDiagramSynthesis<TuringMachi
     }
 
 }
+```
 
 Note that this is not Java, but [Xtend](https://eclipse.org/xtend/documentation/index.html) code. Xtend is a language that compiles to Java and has a bunch of nifty little features that make writing a synthesis easier. The main entry point of our synthesis is the transform method. As you can see, the method gets a TuringMachine instance and returns a KNode. That KNode will contain our actual diagram.
 Visualizing States
