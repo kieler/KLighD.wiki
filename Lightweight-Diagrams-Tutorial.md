@@ -166,3 +166,38 @@ private def KNode transform(State state) {
     return stateNode;
 }
 ```
+2. While this method does indeed create a node for the state passed to it, KLighD wouldn't know how to render it yet. Let's draw the node as a rounded rectangle by adding the following line before the return statement:
+```
+stateNode.addRoundedRectangle(4, 4, 2);
+```
+3. The only thing missing now is a label with the state's name:
+```
+stateNode.addInsideCenteredNodeLabel(state.name,
+    KlighdConstants.DEFAULT_FONT_SIZE,
+    KlighdConstants.DEFAULT_FONT_NAME);
+stateNode.addLayoutParam(
+    CoreOptions.NODE_SIZE_CONSTRAINTS,
+    EnumSet.of(SizeConstraint.MINIMUM_SIZE, SizeConstraint.NODE_LABELS));
+```
+4. Now that we know how to transform states, we have to call our new method from the main transformation method. Replace the comment in its body with the following line of code:
+```
+model.states.forEach[ s | root.children += transform(s) ]
+```
+
+Let's see if our visualization works. Start your program and follow these steps:
+
+1. Right-click the Package Explorer and select New -> Project.
+2. In the dialogue, select General -> Project and click Next.
+3. Give the project a meaningful name (Foo is a classic) and click Finish.
+4. Right-click your new project in the Package Explorer and select New -> Other.
+5. In the dialogue, select Example EMF Model Creation Wizards -> Turingmachine Model and click Next.
+6. Give your Turing machine file a meaningful name (Bar.turingmachine is a classic) and click next.
+7. As the Model Object, select Turing Machine, which is the root element of our model. Click Finish.
+8. In the editor that opens, expand the first row. Make sure the Properties view is open by right-clicking in the editor and selecting Show Properties View.
+9. Right-click Turing Machine and select New Child -> State. Give the state a name through the properties view, such as Wilhelm Tell. Also mark it as the initial state of the Turing machine.
+10. Add another, non-initial state named Apple.
+11. Save the file.
+
+To test your visualization, you can right-click either the file in the Package Explorer or the Turing Machine row in the editor and select Open TuringMachine diagram. A KLighD view should open and display something like this:
+
+![](/attachments/result_1.png)
