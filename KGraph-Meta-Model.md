@@ -5,19 +5,19 @@ all capabilities of EMF models such as storage in XML format,
 transformation, and validation. The KGraph is used for several purposes:
 
 -   as intermediate data structure in
-    the [clipse Layout Kernel for
+    the Eclipse Layout Kernel for
     exchanging layout information between graphical diagrams and graph
     layout algorithms,
 -   as a file format for graphs in
-    the [KWebS](https://rtsys.informatik.uni-kiel.de/confluence/pages/viewpage.action?pageId=328093) project,
+    the KWebS project,
     and
 -   as basic structure for the notational model of
-    the [KLighD](Lightweight_Diagrams_KLighD_) project.
+    the [KLighD](https://github.com/kieler/KLighD/wiki) project.
 
 The meta model and generated data structure is contained in the plugin
 [`de.cau.cs.kieler.core.kgraph`](http://rtsys.informatik.uni-kiel.de/fisheye/browse/%7Ebr=master/kieler/plugins/de.cau.cs.kieler.core.kgraph).
 
-> See also [KRendering](The_KRendering_Notation_Model).
+> See also [KRendering](https://github.com/kieler/KLighD/wiki/The-KRendering-Notation-Model).
 
 
 The Meta Model
@@ -40,7 +40,7 @@ must implement the interface KGraphData. There are two important
 extending models that use this
 interface: KLayoutData, which is used to store
 layout data for the graph,
-and [KRendering](The_KRendering_Notation_Model), which adds graphical
+and [KRendering](https://github.com/kieler/KLighD/wiki/The-KRendering-Notation-Model), which adds graphical
 information. Graph data inherits from the plain
 Java IPropertyHolder interface, which enables it to provide a key-value
 mapping. Keys are IProperty instances, which have an identifier string
