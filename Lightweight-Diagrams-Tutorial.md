@@ -71,7 +71,7 @@ program the actual visualization. But first, let's take a minute to
 think about what we need to do here. Take a look at the following 
 diagram:
 
-![](attachments/klightd.bmp)
+![](attachments/klightd.png)
 
 In our visualization, what we have is an instance of a Turing machine 
 model, and what we want to end up with is a proper diagram that 
