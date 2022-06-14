@@ -4,7 +4,7 @@ will install Eclipse and all the necessary components to develop KLighD
 visualizations before moving on to actually develop a visualization of a
  state machine:
 
-![](/attachments/result_3.png)
+![](attachments/result_3.png)
 
 Preliminaries">Preliminaries</h2><p>There's
  a few things to do before we dive into the tutorial itself. For 
