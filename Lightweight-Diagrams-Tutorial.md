@@ -28,10 +28,13 @@ For this tutorial, we need you to have Eclipse installed:
 ![](attachments/installation.png)
 
 ## Finding Documentation
-During the tutorial, we will cover each topic only briefly, so it is always a good idea to find more information online. Here are some more resources that may prove helpful:</span></p><ul><li><a href="http://docs.oracle.com/javase/8/docs/api/" rel="nofollow">Java™ Platform, Standard Edition 8 API Specification</a><br>As
+During the tutorial, we will cover each topic only briefly, so it is always a good idea to find more information online. Here are some more resources that may prove helpful:
+
+* <a href="http://docs.oracle.com/javase/8/docs/api/" rel="nofollow">Java™ Platform, Standard Edition 8 API Specification</a><br>As
  Java programmers, you will already know this one, but it's so important
  and helpful that it's worth repeating. The API documentation contains 
-just about everything you need to know about the API provided by Java.</li><li><a href="http://help.eclipse.org/juno/index.jsp" rel="nofollow">Eclipse Help System</a><br>Eclipse comes with its own help system that contains a wealth of information. You will be spending most of your time in the <em>Platform Plug-in Developer Guide</em>, which contains the following three important sections:<br><ul><li>Programmer's Guide<br>When
+just about everything you need to know about the API provided by Java.</li><li><a href="http://help.eclipse.org/juno/index.jsp" rel="nofollow">Eclipse Help System</a> 
+* Eclipse comes with its own help system that contains a wealth of information. You will be spending most of your time in the <em>Platform Plug-in Developer Guide</em>, which contains the following three important sections:<br><ul><li>Programmer's Guide<br>When
  you encounter a new topic, such as SWT or JFace, the Programmer's Guide
  often contains helpful articles to give you a first overview. 
 Recommended reading.</li><li>References -&gt; API Reference<br>One of 
