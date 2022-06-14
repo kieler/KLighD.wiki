@@ -71,7 +71,7 @@ program the actual visualization. But first, let's take a minute to
 think about what we need to do here. Take a look at the following 
 diagram:
 
-![](/attachments/klightd.png)
+![](attachments/klightd.png)
 
 In our visualization, what we have is an instance of a Turing machine 
 model, and what we want to end up with is a proper diagram that 
@@ -89,14 +89,14 @@ to augment our KGraph by KRendering information. See <a href="https://github.com
 ## Adding a Visualization Project
 <ol><li>Right-click in the <em>Package Explorer</em> and select <em>New</em> -&gt; <em>Other</em>. From the list, select <em>KIELER Lightweight Diagrams</em> -&gt; <em>KLighD Project</em>.
 
-![](/attachments/klightd_wizard_1.png)
+![](attachments/klightd_wizard_1.png)
 
 </li><li>
 Give your new project a proper name and select the base element of the model
  you want to visualize. Here's what you should enter here before 
 clicking <em>Finish</em>:
 
-![](/attachments/klightd_wizard_2.png)
+![](attachments/klightd_wizard_2.png)
 
 Note that we ask the wizard to create a menu item for files with the <code>.turingmachine</code> extension. Those will be the files we save our Turing machines in.</li></ol><p>
 
@@ -200,4 +200,4 @@ Let's see if our visualization works. Start your program and follow these steps:
 
 To test your visualization, you can right-click either the file in the Package Explorer or the Turing Machine row in the editor and select Open TuringMachine diagram. A KLighD view should open and display something like this:
 
-![](/attachments/result_1.png)
+![](attachments/result_1.png)
