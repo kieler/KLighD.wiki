@@ -201,3 +201,65 @@ Let's see if our visualization works. Start your program and follow these steps:
 To test your visualization, you can right-click either the file in the Package Explorer or the Turing Machine row in the editor and select Open TuringMachine diagram. A KLighD view should open and display something like this:
 
 ![](attachments/result_1.png)
+
+That's quite nice already, but we have no way to determine which of these states is the default. Let's add a hideously ugly background colour to initial states by changing the line that adds a rounded rectangle:
+
+```
+stateNode.addRoundedRectangle(4, 4, 2) => [ rect |
+    if (state.initial) {
+        rect.setBackgroundColor(210, 130, 210);
+    }
+];
+```
+
+The result should look something like this (I told you it was going to be hideous):
+
+![](attachments/result_2.png)
+
+### Visualizing Transitions
+
+Now that we have our states, it's time to visualize transitions as well. It would be nice to just transform transitions leaving a given state while we're transforming that state. Let's do that:
+
+1. Add the following code right before the `return` statement in the state transformation method:
+```
+stateNode.outgoingEdges.addAll(state.outgoingTransitions.map[ t | transform(t) ])
+```
+2. Of course, we will have to add a `transform` method for transitions now:
+```
+private def KEdge transform(Transition trans) {
+    val transEdge = trans.createEdge().associateWith(trans)
+ 
+    return transEdge;
+}
+```
+3. Again, we need to tell KLighD how to render the label:
+```
+transEdge.addPolyline(2).addHeadArrowDecorator();
+```
+4. And the edge also needs a label that describes the transition:
+```
+// Add a label to the edge
+val label = KGraphUtil.createInitializedLabel(transEdge);
+val labelText = trans.trigger + " / "
+           + trans.action + " "
+           + trans.direction + " "
+           + trans.newChar;
+label.configureCenterEdgeLabel(labelText,
+    KlighdConstants.DEFAULT_FONT_SIZE,
+    KlighdConstants.DEFAULT_FONT_NAME);
+```
+5. What is missing now is to set the edge target to the node that represents the target state. There's a problem here, though: we don't even know if the target state already had a node created for it. Thus, we need to make sure it does:
+```
+transEdge.target = transform(trans.targetState);
+```
+6. This, however, results in a different problem: if the target state already had a node created for it, we now create another node. What we would need the state transformation method to do would be to first check if a node has already been created for a given state, and, if so, return that instead of creating a new one. It turns out that Xtend already supports this pattern. Change the method's declaration and its first line to the following:
+```
+private def create stateNode : state.createNode() transform(State state) {
+    stateNode.associateWith(state);
+```
+Also, remove the return statement. Xtend now checks if we already created a node for the given state and, if not, execute the code in the method.  
+
+
+Start your program again, open your Turing machine file and add an outgoing transition to your Wilhelm Tell state. Change the  properties 'New Char' and 'Trigger' to arbirtary characters (but not 0, since that translates to the ASCII char null and will kill your Label).  Set the Apple state as the transition's target state. Save the model and fire up a KLighD view. It should look something like this: 
+
+![](attachments/result_3.png)
