@@ -17,7 +17,14 @@ get ready for the tutorial tasks.
 Before moving on with this tutorial, it is a good idea to familiarize yourself with the KGraph data structure, which we have a tutorial about (sort of).
 
 ## Required Software
-For this tutorial, we need you to have Eclipse installed:</p><ol data-hasbody="false" data-macro-name="excerpt-include"><li>Install <a href="http://eclipse.org/downloads" rel="nofollow">Eclipse</a>. For what we do, we recommend installing the Eclipse<strong> Modeling Tools</strong> (not Classic, not Java Developers).</li><li>Install the <em>KIELER KGraph Editing and Visualization</em> for this tutorial.<br><ol><li>Go to <em>Help &gt; Install New Software</em></li><li>Use either of our nightly update site at <a href="https://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/pragmatics/" rel="nofollow">https://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/pragmatics/</a> or one of the <a href="https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/">releases</a>.</li><li>Check <em>KIELER Lightweight Diagrams - Developer Resources &amp; Examples</em> and finish the wizard.<br>
+For this tutorial, we need you to have Eclipse installed:
+
+1. Install [Eclipse](http://eclipse.org/downloads). For what we do, we recommend installing the Eclipse Modeling Tools (not Classic, not Java Developers).
+2. Install the KIELER KGraph Editing and Visualization for this tutorial.
+    a. Go to Help > Install New Software
+    b. Use either of our nightly update site at [http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly/](http://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/) or one of the [releases](https://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/pragmatics/).
+    c. Check KIELER Lightweight Diagrams - Developer Resources & Examples and finish the wizard.
+
 ![](attachments/installation.png)
 
 ## Finding Documentation
