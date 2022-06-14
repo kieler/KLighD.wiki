@@ -144,15 +144,8 @@ class TuringMachineDiagramSynthesis extends AbstractDiagramSynthesis<TuringMachi
      
 }
 ```
-<div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code"><div class="codeContent panelContent pdl"><div><div id="highlighter_551592" class="syntaxhighlighter sh-confluence  scala">
-
  
---
-
-Note that this is not Java, but <a href="https://eclipse.org/xtend/documentation/index.html" class="external-link" rel="nofollow">Xtend</a>
- code. Xtend is a language that compiles to Java and has a bunch of 
-nifty little features that make writing a synthesis easier. The main 
-entry point of our synthesis is the <code>transform</code> method. As you can see, the method gets a <code>TuringMachine</code> instance and returns a <code>KNode</code>. That <code>KNode</code> will contain our actual diagram.</p>Note that this is not Java, but [Xtend](https://eclipse.org/xtend/documentation/index.html) code. Xtend is a language that compiles to Java and has a bunch of nifty little features that make writing a synthesis easier. The main entry point of our synthesis is the transform method. As you can see, the method gets a TuringMachine instance and returns a KNode. That KNode will contain our actual diagram.
+Note that this is not Java, but [Xtend](https://eclipse.org/xtend/documentation/index.html) code. Xtend is a language that compiles to Java and has a bunch of nifty little features that make writing a synthesis easier. The main entry point of our synthesis is the transform method. As you can see, the method gets a TuringMachine instance and returns a KNode. That KNode will contain our actual diagram.
 
 ### Visualizing States
 
