@@ -113,27 +113,21 @@ However, these objects doesn't have graphical representations before you
 attach additional data to them. There are two sorts of Information that
 you can attach to your KGraph data structure.
 
- 
-
-1.KRendering data
-
-You can use KRendering data  to specify how graph elements were drawn.
+1. KRendering data: You can use KRendering data  to specify how graph elements were drawn.
 Therefor, the KRendering meta model provides basic graphical figures
 like rectangles, text elements, lines and properties like text size or
 background color.
 
-2.KLayoutData
-
-By attaching KLayoutData to KGraph objects, you can specify how these
+2. KLayoutData:By attaching KLayoutData to KGraph objects, you can specify how these
 elements are handled by during the layout phase. This means, you can
 choose a layout algorithm and define properties for it.
 
-Using the textual KGraph Editor
+## Using the textual KGraph Editor
 
 In this chapter we will use the textual KGraph Editor to create a
 prototype for a simple state diagram.  
 
-Prerequisites
+### Prerequisites
 
 1.  Follow the steps 1 and 2 of the section ,Testing the Klighd
     installation‘ to create a new file with the name ,statechart.kgraph‘
@@ -151,9 +145,9 @@ KNode {
 > Notice: You can use the eclipse content assist (press ctrl + space) to
 > get hints on what statement the syntax expects from you.
 
-A Simple Rendering
+### A Simple Rendering
 
-1\. Now attach a new child node to it by adding the following lines
+1. Now attach a new child node to it by adding the following lines
 between the curly brackets of the root node:
 
 ``` java
@@ -165,7 +159,7 @@ KNode{
 
  This node should later represent a simple state.
 
- 2. To archive this, we must attach KRenderings to it. Do this by adding
+2. To archive this, we must attach KRenderings to it. Do this by adding
 the following lines between the curly brackets of the node.
 
 ``` java
@@ -223,7 +217,7 @@ RoundedRectangle 30 30 {
 As a result we have a  complete visualization of at least one simple
 state.
 
-Connecting diagram elements.
+### Connecting diagram elements.
 
 This section explains how edges can be used to connect diagram elements.
 Before we can begin with this, we have to add a second graph element.
@@ -290,7 +284,7 @@ change these values during the layout phase.
 
 The light diagram view should now display something like this:
 
-Using placement data to create complex renderings.
+## Using placement data to create complex renderings.
 
 This section should explain how complex rendering can be build up of
 simple ones, using placement data. 
