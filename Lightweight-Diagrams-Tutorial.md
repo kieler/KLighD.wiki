@@ -1,4 +1,4 @@
-<p>KIELER Lightweight Diagrams (KLighD) allows you to develop 
+KIELER Lightweight Diagrams (KLighD) allows you to develop 
 visualizations for data structures quite easily. In this tutorial, we 
 will install Eclipse and all the necessary components to develop KLighD 
 visualizations before moving on to actually develop a visualization of a
@@ -6,11 +6,22 @@ visualizations before moving on to actually develop a visualization of a
 
 ![](attachments/result_3.png)
 
-Preliminaries">Preliminaries</h2><p>There's
- a few things to do before we dive into the tutorial itself. For 
+## Preliminaries
+There are a few things to do before we dive into the tutorial itself. For 
 example, to do Eclipse programming, you will have to get your hands on 
 an Eclipse installation first. Read through the following sections to 
-get ready for the tutorial tasks.</p><h2 id="LightweightDiagrams(KLighD)-SuggestedReading">Suggested Reading</h2><p>Before moving on with this tutorial, it is a good idea to familiarize yourself with the KGraph data structure, which we have <a href="https://rtsys.informatik.uni-kiel.de/confluence/pages/viewpage.action?pageId=10751546">a tutorial about (sort of)</a>.</p><h2 id="LightweightDiagrams(KLighD)-RequiredSoftware">Required Software</h2><p>For this tutorial, we need you to have Eclipse installed:</p><ol data-hasbody="false" data-macro-name="excerpt-include"><li>Install <a href="http://eclipse.org/downloads" rel="nofollow">Eclipse</a>. For what we do, we recommend installing the Eclipse<strong> Modeling Tools</strong> (not Classic, not Java Developers).</li><li>Install the <em>KIELER KGraph Editing and Visualization</em> for this tutorial.<br><ol><li>Go to <em>Help &gt; Install New Software</em></li><li>Use either of our nightly update site at <a href="http://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/" rel="nofollow">http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly/</a> or one of the <a href="https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Pragmatics+Update+Site">releases</a>.</li><li>Check <em>KIELER Lightweight Diagrams - Developer Resources &amp; Examples</em> and finish the wizard.<br><span><img draggable="false" src="https://rtsys.informatik.uni-kiel.de/confluence/download/attachments/10751610/installation.png?version=1&amp;modificationDate=1428590794000&amp;api=v2" data-image-src="/confluence/download/attachments/10751610/installation.png?version=1&amp;modificationDate=1428590794000&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="10977416" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="installation.png" data-base-url="https://rtsys.informatik.uni-kiel.de/confluence" data-linked-resource-content-type="image/png" data-linked-resource-container-id="10751610" data-linked-resource-container-version="7" width="500"></span></li></ol></li></ol><h2 id="LightweightDiagrams(KLighD)-FindingDocumentation">Finding Documentation</h2><p><span data-hasbody="false" data-macro-name="excerpt-include">During the tutorial, we will cover each topic only briefly, so it is always a good idea to find more information <a href="http://en.wikipedia.org/wiki/Internet" rel="nofollow">online</a>. Here's some more resources that may prove helpful:</span></p><ul><li><a href="http://docs.oracle.com/javase/8/docs/api/" rel="nofollow">Java™ Platform, Standard Edition 8 API Specification</a><br>As
+get ready for the tutorial tasks.
+
+### Suggested Reading
+
+Before moving on with this tutorial, it is a good idea to familiarize yourself with the KGraph data structure, which we have a tutorial about (sort of).
+
+## Required Software
+For this tutorial, we need you to have Eclipse installed:</p><ol data-hasbody="false" data-macro-name="excerpt-include"><li>Install <a href="http://eclipse.org/downloads" rel="nofollow">Eclipse</a>. For what we do, we recommend installing the Eclipse<strong> Modeling Tools</strong> (not Classic, not Java Developers).</li><li>Install the <em>KIELER KGraph Editing and Visualization</em> for this tutorial.<br><ol><li>Go to <em>Help &gt; Install New Software</em></li><li>Use either of our nightly update site at <a href="https://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/pragmatics/" rel="nofollow">https://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/pragmatics/</a> or one of the <a href="https://rtsys.informatik.uni-kiel.de/~kieler/updatesite/">releases</a>.</li><li>Check <em>KIELER Lightweight Diagrams - Developer Resources &amp; Examples</em> and finish the wizard.<br>
+![](attachments/installation.png)
+
+## Finding Documentation
+During the tutorial, we will cover each topic only briefly, so it is always a good idea to find more information online. Here are some more resources that may prove helpful:</span></p><ul><li><a href="http://docs.oracle.com/javase/8/docs/api/" rel="nofollow">Java™ Platform, Standard Edition 8 API Specification</a><br>As
  Java programmers, you will already know this one, but it's so important
  and helpful that it's worth repeating. The API documentation contains 
 just about everything you need to know about the API provided by Java.</li><li><a href="http://help.eclipse.org/juno/index.jsp" rel="nofollow">Eclipse Help System</a><br>Eclipse comes with its own help system that contains a wealth of information. You will be spending most of your time in the <em>Platform Plug-in Developer Guide</em>, which contains the following three important sections:<br><ul><li>Programmer's Guide<br>When
@@ -26,21 +37,16 @@ framework along with information about what they are and how to use
 them. Also extremely helpful.</li></ul></li><li><a href="http://wiki.eclipse.org/Main_Page" rel="nofollow">Eclipsepedia</a><br>The official Eclipse Wiki. Contains a wealth of information on Eclipse programming.</li><li><a href="http://www.eclipse.org/resources/" rel="nofollow">Eclipse Resources</a><br>Provides forums, tutorials, articles, presentations, etc. on Eclipse and Eclipse-related topics.</li><li><a href="https://github.com/eclipse/elk/wiki" rel="nofollow">Eclipse Layout Kernel</a> <img src="https://rtsys.informatik.uni-kiel.de/confluence/s/-pq3vfr/8703/51k4y0/_/images/icons/emoticons/thumbs_up.svg" data-emoticon-name="thumbs-up" alt="(Daumen hoch)"> <img src="https://rtsys.informatik.uni-kiel.de/confluence/s/-pq3vfr/8703/51k4y0/_/images/icons/emoticons/warning.svg" data-emoticon-name="warning" alt="(Warnung)"><br>Documentation
  on how the layout infrastructure works and on how to write your own 
 layout algorithms. This is our project, so if you find that something is
- unclear or missing, tell us about it!</li></ul><p>You will find that 
-despite of all of these resources Eclipse is still not as well commented
- and documented as we'd like it to be. Finding out how stuff works in 
-the world of Eclipse can thus sometimes be a challenge. However, you are
- not alone: this also applies to many people who are conveniently 
-connected by something called <em>The Internet</em>. It should go without saying that if all else fails, <a href="http://www.google.de/" rel="nofollow">Google</a>
- often turns up great tutorials or solutions to problems you may run 
-into. And if it doesn't, your advisers will be happy to help.</p><p>As far as KIELER documentation is concerned, you will find documentation at the <a href="https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Home">KIELER Confluence</a>.
- The documentation is not as complete as we (and especially everyone 
-else) would like it to be, however, so feel free to ask those 
-responsible for help if you have questions that the documentation fails 
-to answer.</p><h2 id="LightweightDiagrams(KLighD)-SettingUpYourWorkspace">Setting Up Your Workspace</h2><p>Once
- you have started your (possibly brand new) Eclipse installation, your 
+ unclear or missing, tell us about it!
+
+## Setting Up Your Workspace
+Once you have started your (possibly brand new) Eclipse installation, your 
 workspace is completely empty. For this tutorial, however, we need a bit
- of sample code to work with:</p><ol><li><a href="https://git.rtsys.informatik.uni-kiel.de/plugins/servlet/archive/projects/MISC/repos/tutorials?at=refs%2Fheads%2Fklighd" rel="nofollow">Download </a>the zip file with all our prepared tutorial plugins from our Stash. Unzip the file.</li><li>Open the context menu within the <em>Package-Explorer</em> (on the very left, right-click the empty space).</li><li>Select <em>Import</em>. Then chose <em>General &gt; Existing Projects into Workspace</em>.</li><li>Browse to the location where you unzipped the downloaded plug-ins. Check the check box in front of all the <code>de.cau.cs.kieler.tutorials.klighd.*</code> projects and press <em>Finish.<br><span><img draggable="false" src="https://rtsys.informatik.uni-kiel.de/confluence/download/attachments/10751615/import.png?version=1&amp;modificationDate=1428596033000&amp;api=v2" data-image-src="/confluence/download/attachments/10751615/import.png?version=1&amp;modificationDate=1428596033000&amp;api=v2" data-unresolved-comment-count="0" data-linked-resource-id="10977417" data-linked-resource-version="1" data-linked-resource-type="attachment" data-linked-resource-default-alias="import.png" data-base-url="https://rtsys.informatik.uni-kiel.de/confluence" data-linked-resource-content-type="image/png" data-linked-resource-container-id="10751615" data-linked-resource-container-version="25" width="500"></span></em></li></ol><p>The imported projects contain a meta model for <a href="http://en.wikipedia.org/wiki/Turing_machine" rel="nofollow">Turing machines</a>.
+ of sample code to work with:</p><ol><li><a href="https://github.com/kieler/KLighD/wiki/attachments/wiki-tutorials-klighd.zip" rel="nofollow">Download </a>the zip file with all our prepared tutorial plugins from our Stash. Unzip the file.</li><li>Open the context menu within the <em>Package-Explorer</em> (on the very left, right-click the empty space).</li><li>Select <em>Import</em>. Then chose <em>General &gt; Existing Projects into Workspace</em>.</li><li>Browse to the location where you unzipped the downloaded plug-ins. Check the check box in front of all the <code>de.cau.cs.kieler.tutorials.klighd.*</code> projects and press <em>Finish.<
+
+![](attachments/import.png)
+
+</li></ol><p>The imported projects contain a meta model for <a href="http://en.wikipedia.org/wiki/Turing_machine" rel="nofollow">Turing machines</a>.
  (You may notice that this tutorial thus also slips in a perfect 
 opportunity to brush up on your knowledge of Turing machines. Consider 
 it a public service and thank us later.) It does not model the tape or 
