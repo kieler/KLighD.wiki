@@ -1,6 +1,6 @@
 > Parts of the information below may be **outdated**.
 
-> See also [KGraph](KGraph_Meta_Model)
+> See also [KGraph](https://github.com/kieler/KLighD/wiki/KGraph-Meta-Model)
 
 
 ![](attachments/885216/1048702.png)
