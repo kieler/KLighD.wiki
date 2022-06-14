@@ -1,13 +1,9 @@
-Parts of the information below may be **outdated**.
+> Parts of the information below may be **outdated**.
 
- 
+> See also [KGraph](KGraph_Meta_Model)
 
-See also [KGraph](KGraph_Meta_Model) and
-[KLayoutData](KLayoutData_Meta_Model).
 
 ![](attachments/885216/1048702.png)
-
- 
 
 The KRendering data structure is used to specify the visual
 representation of a KGraph structure. Therefor an individual KRendering
@@ -28,8 +24,6 @@ stored rendering can be reused by referencing it with a KRenderingRef.
 
 The following figure shows basic container renderings.
 
- 
-
 ![](attachments/885216/1048703.png)
 
 Children of KContainerRenderings are placed inside, depending on the
@@ -42,8 +36,6 @@ specify the bounding box of a KRendering. The coordinates are relativ to
 left/right and top/bottom of the parent and have an absolute and
 relative part.
 
- 
-
 ![](attachments/885216/1048704.png)
 
 Rendering details e.g. LineWidth, ForegroundColor, Foreground visibility
@@ -52,30 +44,15 @@ styles in the list overwrite later ones. By setting the attribute
 propagateToChildren you can apply the style to all children of the
 rendering.
 
- 
-
-------------------------------------------------------------------------
 
 Working with the KLighD editor
 ------------------------------
 
-Installing the required plugins
-
 Before we can start with creating diagrams, we have to install the
 necessary plugins into our Eclipse IDE. The easiest way getting the
-latest release is downloading it from the KIELER git repository. 
-
- See here a detailed documentation on this topic:
-
-http://www.rtsys.informatik.uni-kiel.de/confluence/display/KIELER/Using+Git
-
- 
-
-Testing the KlighD installation
-
-If you have followed the steps on the linked page above, you should have
-a working KIELER environment including KLighD. To make sure that this is
-true, you can follow these steps to create a simple KLighD
+latest release is downloading it from the KIELER git repository
+To make sure that your Eclipse setup works as intended,
+ you can follow these steps to create a simple KLighD
 visualization.
 
 Create an empty Project by selecting: 
@@ -95,7 +72,6 @@ Eclipse Project Explorer and then
 
 Finally double click to open this file and copy the following lines of
 code into the editor that pops up.  
- 
 
 ``` java
 KNode { 
@@ -120,7 +96,7 @@ that looks like this:
 
 If you don‘t see it, try selecting: window-\>open view-\>Light Diagram.
 
-KLighD Basics
+### KLighD Basics
 
 In this section we will look at basic concepts behind a KLighD
 visualization to understand how the involved data structures specify a
@@ -172,8 +148,8 @@ KNode {
 }
 ```
 
-Notice: You can use the eclipse content assist (press ctrl + space) to
-get hints on what statement the syntax expects from you.
+> Notice: You can use the eclipse content assist (press ctrl + space) to
+> get hints on what statement the syntax expects from you.
 
 A Simple Rendering
 
@@ -286,7 +262,7 @@ KNode {
 }
 ```
 
-1.To create an outgoing edge, simply write the following directly after
+1. To create an outgoing edge, simply write the following directly after
 the source KNode specification.
 
 ``` java
@@ -319,9 +295,7 @@ Using placement data to create complex renderings.
 This section should explain how complex rendering can be build up of
 simple ones, using placement data. 
 
-  
-
-KDirectPlacement
+### KDirectPlacement
 
 Direct placement is the default placement data. With KDirectPlacmentData
 you can define the bounding box for the rendering. 
@@ -348,9 +322,7 @@ the position of child renderings.
 
 ![](attachments/885216/2293770.png)
 
- 
-
-KGridPlacement
+### KGridPlacement
 
 Grid placement is another possibility KLighD offers to arrange child
 renderings. As the name suggest, you can use it to place child rendering
@@ -363,7 +335,7 @@ arrange four rectangles on a grid with two columns.
 As you can see, the rectangles where placed in syntactical order from
 left to right and top to bottom on the grid.
 
-Using Styles
+### Using Styles
 
 You can specify rendering details of KRenderings by adding styles to
 them.  Simply type in ,styles:‘ followed by a list of the desired
