@@ -1,6 +1,4 @@
-_Please see the [Quick Start Guide](getting-started) for setup instructions._
-
- * [Instructions on how to prepare and publish a release](Release-preparation) 
+_Please see the [Quick Start Guide](getting-started) for setup instructions and the [Lightweight Diagrams Tutorial](https://github.com/kieler/KLighD/wiki/Lightweight-Diagrams-Tutorial) for usage examples._
 
 The Big Picture
 ===============
@@ -68,3 +66,5 @@ KLighD diagram synthesis shown at **[XtextCon
 -   [The KRendering Notation Model](The_KRendering_Notation_Model)
 -   [The Eclipse Layout Kernel (ELK)](https://www.eclipse.org/elk/)
 -   [Piccolo 2D](http://www.piccolo2d.org)
+
+> [Instructions on how to prepare and publish a release](Release-preparation) 
