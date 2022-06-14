@@ -20,14 +20,18 @@ The meta model and generated data structure is contained in the plugin
 > See also [KRendering](https://github.com/kieler/KLighD/wiki/The-KRendering-Notation-Model).
 
 
-The Meta Model
+The KGraph Meta Model
 ==============
 
 ![](attachments/885075/1048642.png)
 
 Each node in a KGraph may contain other nodes, thus representing a
 nested sub-graph. The graph itself is represented by a top-level node
-that has no parent node. Nodes may have incoming and outgoing edges, and
+that has no parent node. This meta-node is then further subclassed into meta-parent nodes which in turn belong to the respective second-order meta (or meta-meta) models.
+
+
+
+ Nodes may have incoming and outgoing edges, and
 each edge has references to its source node and its target node. Usage
 of ports is optional and can be applied to special cases such as data
 flow diagrams. If ports are used, they each contain a list of connected
