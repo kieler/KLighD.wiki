@@ -46,7 +46,7 @@ workspace is completely empty. For this tutorial, however, we need a bit
 
 ![](attachments/import.png)
 
-</li></ol><p>The imported projects contain a meta model for <a href="http://en.wikipedia.org/wiki/Turing_machine" rel="nofollow">Turing machines</a>.
+</li></li></li></ol><p>The imported projects contain a meta model for <a href="http://en.wikipedia.org/wiki/Turing_machine" rel="nofollow">Turing machines</a>.
  (You may notice that this tutorial thus also slips in a perfect 
 opportunity to brush up on your knowledge of Turing machines. Consider 
 it a public service and thank us later.) It does not model the tape or 
