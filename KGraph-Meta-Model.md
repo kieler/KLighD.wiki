@@ -15,7 +15,7 @@ transformation, and validation. The KGraph is used for several purposes:
     the [KLighD](https://github.com/kieler/KLighD/wiki) project.
 
 The meta model and generated data structure is contained in the plugin
-[`de.cau.cs.kieler.core.kgraph`](http://rtsys.informatik.uni-kiel.de/fisheye/browse/%7Ebr=master/kieler/plugins/de.cau.cs.kieler.core.kgraph).
+`de.cau.cs.kieler.core.kgraph`.
 
 > See also [KRendering](https://github.com/kieler/KLighD/wiki/The-KRendering-Notation-Model).
 
