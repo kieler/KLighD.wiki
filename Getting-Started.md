@@ -50,7 +50,7 @@ the list of available classes. Of course you might alter the project's
 name, the name of the diagram synthesis implementation and its
 containing package. Finally choose your favorite implementation language
 - we like Xtend very much for this
-purpose! <img src="images/icons/emoticons/smile.svg" class="emoticon emoticon-smile" alt="(Lächeln)" /> If
+purpose! 😃 If
 you don't like to have a simple popup menu contribution for testing
 purposes, uncheck the corresponding checkbox.
 
@@ -75,19 +75,8 @@ is `createEdge()` for that purpose. Set source and target node of those
 edges accordingly, this will implicitly add the edges to the diagram
 (via EMF's `EOpposite` mechanism). You can reveal an already created
 node representing a certain domain element by calling
-*domainElement*.`getNode()`, or simply *domainElement*.`node`. Have a
-look
-at [UML2UseCaseDiagramSynthesis](http://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/pragmatics/browse/plugins/de.cau.cs.kieler.klighd.examples/src/de/cau/cs/kieler/klighd/examples/uml2/UML2UseCaseDiagramSynthesis.xtend), which
-is part of
-our [examples](http://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/pragmatics/browse/plugins/de.cau.cs.kieler.klighd.examples/) project,
-on how to do that. If you are interested in diagrams with nodes and
-edges connected via ports (as depicted in Figure 2 in *Just Model! -
-...*) have a look
-at [CircuitDiagramSynthesis](http://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/pragmatics/browse/plugins/de.cau.cs.kieler.klighd.examples/src/de/cau/cs/kieler/klighd/examples/circuit/CircuitDiagramSynthesis.xtend). For
-convenience you might also want to import the examples project into your
-workspace. Simply switch to the *Plug-ins* view and
-import `de.cau.cs.kieler.klighd.examples` as *Source Project*, see
-screen shot below.
+*domainElement*.`getNode()`, or simply *domainElement*.`node`.
+
 
 Finally attach figure specifications to the nodes and edges, most
 conveniently by means of the extension methods provided by the
@@ -109,8 +98,8 @@ Import or create a project with some of your model data. If your model
 format has been described by means of Ecore, you can open your model
 with a matching EMF tree editor as shown in the following screenshot
 (here we used the Ecore format itself, so we used an "arbitrary" Ecore
-model
-<img src="images/icons/emoticons/wink.svg" class="emoticon emoticon-wink" alt="(Zwinkern)" />).  
+model)
+
 Open the context menu while an instance of your source model type is
 selected, and hit the *Open ... diagram* entry. Btw.: The menu entry is
 enabled as far as the selected elements are of your source model type.
@@ -141,14 +130,12 @@ at [vogella.com](http://www.vogella.com/articles/EclipseCommands/article.html#fi
 Exemplary diagram syntheses
 ---------------------------
 
-Exemplary use case diagrams (created by
-the [UML2UseCaseDiagramSynthesis](http://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/pragmatics/browse/plugins/de.cau.cs.kieler.klighd.examples/src/de/cau/cs/kieler/klighd/examples/uml2/UML2UseCaseDiagramSynthesis.xtend)) and
-circuit diagrams (created by the
-[CircuitDiagramSynthesis](http://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/pragmatics/browse/plugins/de.cau.cs.kieler.klighd.examples/src/de/cau/cs/kieler/klighd/examples/circuit/CircuitDiagramSynthesis.xtend)) are shown
-in following screenshots, the source UML & Circuit models are part of
-the examples project, too. In order to obtain those diagrams enable the
+Exemplary use case diagrams are shown
+in the following screenshots, the source UML & Circuit models are part of
+the examples project. In order to obtain those diagrams enable the
 automatic diagram creation by activating *Visualize EMF tree editor
-content (KLighD)* as shown below.  
+content (KLighD)* as shown below. 
+ 
 ![](attachments/328115/8978518.png) 
 
 Then open the models and select one of its elements (open My.circuit
