@@ -1,17 +1,12 @@
 KGraph Text (KGT)
 =================
 
-**Project Information**
-
-Responsible:
-
--   [Christian
-    Schneider](http://www.informatik.uni-kiel.de/rtsys/kontakt/christian-schneider/)
+> **Project Information** Responsible: [Christian Schneider](http://www.informatik.uni-kiel.de/rtsys/kontakt/christian-schneider/)
 
 The KGraph Text (KGT) project provides a textual syntax and editor for
 specifying KGraphs. While editing the KGraph in the textual editor, we
 provide a visualization of the graph in a [KLighD
-view](Lightweight_Diagrams_KLighD_). This project was started with two
+view](https://github.com/kieler/pragmatics/wiki). This project was started with two
 use cases in mind:
 
 1.  Unit testing: KGT is a light-weight format that test graphs can be
@@ -21,17 +16,6 @@ use cases in mind:
 
 This page documents the basic syntax of the KGT format and how to use
 the editor together with the KLighD view.
-
-**Content**
-
--   [Quick Start Tutorial](#KGraphText(KGT)-QuickStartTutorial)
--   [The KGraph Text Format](#KGraphText(KGT)-TheKGraphTextFormat)
-    -   [Basic Syntax](#KGraphText(KGT)-BasicSyntax)
-    -   [Types of Objects in the
-        KGraph](#KGraphText(KGT)-TypesofObjectsintheKGraph)
-    -   [Object Parameters](#KGraphText(KGT)-ObjectParameters)
-    -   [Object Properties](#KGraphText(KGT)-ObjectProperties)
--   [A More Complex Example](#KGraphText(KGT)-AMoreComplexExample)
 
 Quick Start Tutorial
 ====================
@@ -50,11 +34,6 @@ In this section, we will take a closer look at the KGT syntax. We will
 start with the basic syntax. We will then take a look at the different
 kinds of objects available in KGT and at specifying parameters and
 properties of these objects.
-
-Shortcut
-
-If you prefer reading Xtext grammars, you will find it [over
-here](https://git.rtsys.informatik.uni-kiel.de/projects/KIELER/repos/pragmatics/browse/plugins/de.cau.cs.kieler.core.kgraph.text/src/de/cau/cs/kieler/core/kgraph/text/KGraph.xtext).
 
 Basic Syntax
 ------------
@@ -78,8 +57,6 @@ details).
 With this basic syntax, the following text specifies a complete KGraph
 with three nodes with the IDs `n1`, `n2`, and `n3`:
 
-**Example**
-
 ``` java
 knode n1
 knode n2
@@ -99,8 +76,6 @@ type [id] <details> {
 
 If nodes `n2` and `n3` should be nested inside `n1`, the previous
 example must be changed a little:
-
-**Example**
 
 ``` java
 knode n1 {
@@ -191,8 +166,6 @@ insets: top=<top> bottom=<bottom> left=<left> right=<right>
 
 A node with a predefined size could be written like this:
 
-**Exampe**
-
 ``` java
 knode n1 {
     size: width=100 height=50
@@ -217,7 +190,7 @@ Object Properties
 -----------------
 
 If you have already used a layout algorithm through
-[KIML](Infrastructure_for_Meta_Layout_KIML_), you will know that layout
+KIML, you will know that layout
 algorithms are configured through properties attached to the different
 graph objects. In KGT, this is done through the `properties` section
 that follows the parameters:
@@ -232,8 +205,6 @@ lines, each specifying the value of one property. For example, if we
 want to add ports and a label to a node, we will often have to set
 certain properties on it as well to tell the layout algorithm what to
 do:
-
-**Example**
 
 ``` java
 knode n1 {
@@ -271,8 +242,6 @@ Often enough, we also have to set properties on the graph itself (for
 instance, which layout algorithm to use). In that case, simply include a
 `properties` section at the top of the file:
 
-**Example**
-
 ``` java
 properties:
     de.cau.cs.kieler.algorithm="de.cau.cs.kieler.klay.tree"
@@ -297,8 +266,6 @@ A More Complex Example
 We finish with a more complex example that highlights some of the
 features of the KIELER graph layout technology and how to use it through
 the KGT format.
-
-**Example**
 
 ``` java
 properties:
