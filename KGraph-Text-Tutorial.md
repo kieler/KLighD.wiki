@@ -1,8 +1,8 @@
-The [KGraph](https://rtsys.informatik.uni-kiel.de/confluence/display/KIELER/KGraph+Meta+Model) is the basic data structure used by the [Eclipse Layout Kernel (ELK)](https://www.eclipse.org/elk/) to describe and work with graphs. While developing layout algorithms, it is often necessary to assemble very specific graphs to see what the algorithm does with them. This is what the KGraph Text language was designed for: to be a simple language to assemble KGraphs for testing purposes.
+The KGraph is the basic data structure used by the [Eclipse Layout Kernel (ELK)](https://www.eclipse.org/elk/) to describe and work with graphs. While developing layout algorithms, it is often necessary to assemble very specific graphs to see what the algorithm does with them. This is what the KGraph Text language was designed for: to be a simple language to assemble KGraphs for testing purposes.
 
 This short tutorial will first introduce you to the KGraph and then walk you through writing your first KGT file. Grab a cup of tea and a few biscuits, slip into something more comfortable and get ready!
 
-Preliminaries
+## Preliminaries
 
 There's a few things to do before we dive into the tutorial itself. For example, to do Eclipse ["Getting Started" guide](https://github.com/kieler/KLighD/wiki/Getting-Started) sections to get ready for the tutorial tasks.
 
