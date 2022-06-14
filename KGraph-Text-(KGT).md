@@ -1,8 +1,6 @@
 KGraph Text (KGT)
 =================
 
-> **Project Information** Responsible: [Christian Schneider](http://www.informatik.uni-kiel.de/rtsys/kontakt/christian-schneider/)
-
 The KGraph Text (KGT) project provides a textual syntax and editor for
 specifying KGraphs. While editing the KGraph in the textual editor, we
 provide a visualization of the graph in a [KLighD
