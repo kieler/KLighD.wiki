@@ -13,8 +13,7 @@ anymore. This way the Model-View-Controller paradigm (MVC) shall be
 established at the users' front end of modeling tools. Although KLighD
 is intended to address graphical as well as textual transient views, the
 graphical ones are currently in the focus. The automatic arrangement of
-those views (macro layout) is contributed by
-[KIML](Infrastructure_for_Meta_Layout_KIML_).
+those views (macro layout) is contributed by KIML.
 
 Feel free to watch the following videos illustrating the idea and
 possibilities of transient views of models:
