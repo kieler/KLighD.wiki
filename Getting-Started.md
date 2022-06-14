@@ -177,3 +177,8 @@ Trouble shooting
 -   Increase the `perm memory` size with the VM
     argument `-XX:MaxPermSize=128M` (*Arguments* tab of your Eclipse run
     configuration) if you get a `PermGen space` exception.
+
+Next Steps
+----------
+
+Follow the [KLighD Tutorial](https://github.com/kieler/KLighD/wiki/Lightweight-Diagrams-Tutorial) for more examples. 
