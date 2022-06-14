@@ -1,3 +1,5 @@
+> Parts of the information below may be **outdated**.
+
 Notes on how to prepare a release:
 
 * check out the version that should be the new release on a new local branch named `releases-YYYY-MM-x.y.z`
