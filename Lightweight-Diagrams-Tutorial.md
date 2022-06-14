@@ -263,3 +263,33 @@ Also, remove the return statement. Xtend now checks if we already created a node
 Start your program again, open your Turing machine file and add an outgoing transition to your Wilhelm Tell state. Change the  properties 'New Char' and 'Trigger' to arbirtary characters (but not 0, since that translates to the ASCII char null and will kill your Label).  Set the Apple state as the transition's target state. Save the model and fire up a KLighD view. It should look something like this: 
 
 ![](attachments/result_3.png)
+
+## Going Further
+
+This concludes our little KLighD tutorial, but of course there's a lot you haven't seen yet. To go further, take a look at the other Wiki pages the examples described there. Also, try solving the assignment below, if you like.
+
+### Assignment
+In text files, lists can be written like this:
+```
+* Monday
+  * Prepare lecture
+  * Meeting
+  * Prepare lecture again
+* Tuesday
+  * Throw away lecture
+  * Prepare exam
+    * Assignment 1
+    * Assignment 2
+    * Assignment 3
+* Wednesday
+  * Do nothing
+```
+Create a new project that provides a menu item that fires up a visualization for this kind of list format. The visualization should look something like this:
+
+![](attachments/textvis.png)
+
+1. Create a new KLighD Project that visualizes `String` instances. Let the wizard create a context menu item for files with the extension `textlist`.
+2. The generated command handler will try to let the Eclipse Modeling Framework load the file. Replace this code with code that simply opens the file and reads its content into a `String`.
+3. Write a synthesis that turns a `String` into a KGraph. You can use the synthesis from our tutorial as a template.
+
+When parsing the string, you can simply assume that each level of the list gets indented by exactly two spaces, and that the text of each list item starts after an asterisk followed by a space. No need to build fancy error checking into your solution.
