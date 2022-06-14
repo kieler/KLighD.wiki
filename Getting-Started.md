@@ -1,3 +1,5 @@
+> After installation, the [Lightweight Diagrams Tutorial](https://github.com/kieler/KLighD/wiki/Lightweight-Diagrams-Tutorial) is recommended.
+
 Installation
 ------------
 
