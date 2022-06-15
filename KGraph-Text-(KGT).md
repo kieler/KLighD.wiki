@@ -40,7 +40,7 @@ In KGT, the KGraph is specified by listing the nodes in the graph, their
 ports, edges, and labels. The specification of each type of object
 follows the same basic syntax:
 
-``` java
+``` 
 type [id] <details>
 ```
 
@@ -55,7 +55,7 @@ details).
 With this basic syntax, the following text specifies a complete KGraph
 with three nodes with the IDs `n1`, `n2`, and `n3`:
 
-``` java
+``` 
 knode n1
 knode n2
 knode n3
@@ -66,7 +66,7 @@ are sometimes expected to be) nested in other objects. For instance, a
 port must always belong to a node. To be able to add objects to other
 objects, we extend the basic syntax a little:
 
-``` java
+``` 
 type [id] <details> {
     <declarations>
 }
@@ -75,7 +75,7 @@ type [id] <details> {
 If nodes `n2` and `n3` should be nested inside `n1`, the previous
 example must be changed a little:
 
-``` java
+``` 
 knode n1 {
     knode n2
     knode n3
@@ -156,7 +156,7 @@ Parameters are the first thing inside a block (the curly braces) of an
 object. There are three basic parameters that can be attached to a
 nodes, ports, and labels:
 
-``` java
+``` 
 pos: x=<xPosition> y=<yPosition>
 size: width=<width> height=<height>
 insets: top=<top> bottom=<bottom> left=<left> right=<right>
@@ -164,7 +164,7 @@ insets: top=<top> bottom=<bottom> left=<left> right=<right>
 
 A node with a predefined size could be written like this:
 
-``` java
+``` 
 knode n1 {
     size: width=100 height=50
 }
@@ -174,13 +174,13 @@ Edges are somewhat different. Position, size, and insets aren't
 meaningful to edges, so edges have a different parameter that defines
 their list of bend points:
 
-``` java
+``` 
 points: <source>;<bend>*;<target>
 ```
 
 Each of the points is defined by their x and y coordinate as such:
 
-``` java
+``` 
 <x>,<y>
 ```
 
@@ -193,7 +193,7 @@ algorithms are configured through properties attached to the different
 graph objects. In KGT, this is done through the `properties` section
 that follows the parameters:
 
-``` java
+``` 
 properties:
     <propertyId> = <propertyValue>
 ```
@@ -204,7 +204,7 @@ want to add ports and a label to a node, we will often have to set
 certain properties on it as well to tell the layout algorithm what to
 do:
 
-``` java
+``` 
 knode n1 {
     properties:
         de.cau.cs.kieler.sizeConstraint="PORTS NODE_LABELS"
@@ -240,7 +240,7 @@ Often enough, we also have to set properties on the graph itself (for
 instance, which layout algorithm to use). In that case, simply include a
 `properties` section at the top of the file:
 
-``` java
+``` 
 properties:
     de.cau.cs.kieler.algorithm="de.cau.cs.kieler.klay.tree"
  
@@ -265,7 +265,7 @@ We finish with a more complex example that highlights some of the
 features of the KIELER graph layout technology and how to use it through
 the KGT format.
 
-``` java
+``` 
 properties:
     de.cau.cs.kieler.edgeRouting=ORTHOGONAL
     de.cau.cs.kieler.direction=DOWN
