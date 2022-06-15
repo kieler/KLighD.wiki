@@ -53,7 +53,7 @@ Editing KGraphs
 ---------------
 
 KGraphs can be easily created and edited using our [Textual KGraph
-(KGT)](KGraph_Text_KGT_) format.
+(KGT)](https://github.com/kieler/KLighD/wiki/KGraph-Text-(KGT)) format.
 
 API Example
 -----------
