@@ -62,7 +62,7 @@ KLighD diagram synthesis shown at **[XtextCon
 
 **Incorporated Technologies**
 
--   [The KRendering Notation Model](The_KRendering_Notation_Model)
+-   [The KRendering Notation Model](https://github.com/kieler/KLighD/wiki/The-KRendering-Notation-Model)
 -   [The Eclipse Layout Kernel (ELK)](https://www.eclipse.org/elk/)
 -   [Piccolo 2D](http://www.piccolo2d.org)
 
