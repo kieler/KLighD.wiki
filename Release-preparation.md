@@ -4,8 +4,6 @@ Notes on how to prepare a release:
 
 * check out the version that should be the new release on a new local branch named `releases-YYYY-MM-x.y.z`
 * run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z.vyyyymmdd"`
-* check archiveArtifacts folder in JenkinsFile, need to be `updatesite` (p2) and `klighd` (m2) for releases (`klighd-snapshots` (m2) for nightly), see https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/Jenkinsfile#L54-L63,
-depends on distribution repo definition in root pom, see https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/pom.xml#L113-L122
 * make sure that target platform versions and referenced p2 update sites are in sync, like
 https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.targetplatform/de.cau.cs.kieler.klighd.targetplatform.target#L23
 and
@@ -17,9 +15,8 @@ https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kiel
 * run a local `mvn clean deploy` build, maybe with `-Dmaven.test.skip=true` in the first place
   * keep in mind that KLighD build is a Tycho build and most of the tests are Tycho Surefire tests that are _not_ run by `mvn test` or `mvn package`, but only with `mvn verify`, `mvn install`, or `mvn deploy`
 * push the release branch to GitHub
-   (make sure as far as possible to not run any other branch build in parallel, will harm the UI tests)
 
-* let Jenkins build again and download _workspace_ -> `build/de.cau.cs.kieler.klighd.repository/target/de.cau.cs.kieler.klighd.repository-....zip`, alternative use locally build artifacts
+* let GitHub actions build the branch and download `KLighD P2 Repository`, alternative use locally build artifacts
 
 * if all tests are fine, create and push tag named like `release-YYYY-MM-x.y.z`
 * checkout the branch `gh-pages` into a separate repository clone via
