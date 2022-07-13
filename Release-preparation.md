@@ -31,6 +31,6 @@ https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kiel
 
 * on https://github.com/kieler/KLighD/releases create a release via `Draft a new release`
   * provide name and add a link to the `gh-pages`-based online p2 repository
-  * upload zipped p2 update site named as `KLighD-vx.y.z.zip` containing the same artifacts pushed to `gh-pages`, taken e.g. from Jenkins release branch build -> _workspace_ -> `build/de.cau.cs.kieler.klighd.repository/target/de.cau.cs.kieler.klighd.repository-....zip` 
+  * upload zipped p2 update site named as `KLighD-vx.y.z.zip` containing the same artifacts pushed to `gh-pages`, taken e.g. from GitHub Actions release branch build
   * add some release notes
 * after the sucessfull release, on the master run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z+1.qualifier"` and push that to origin.
