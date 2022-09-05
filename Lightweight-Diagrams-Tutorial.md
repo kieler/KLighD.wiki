@@ -59,7 +59,7 @@ layout algorithms. This is our project, so if you find that something is
 ## Setting Up Your Workspace
 Once you have started your (possibly brand new) Eclipse installation, your 
 workspace is completely empty. For this tutorial, however, we need a bit
- of sample code to work with:</p><ol><li><a href="https://github.com/kieler/KLighD/wiki/attachments/wiki-tutorials-klighd.zip" rel="nofollow">Download </a>the zip file with all our prepared tutorial plugins from our Stash. Unzip the file.</li><li>Open the context menu within the <em>Package-Explorer</em> (on the very left, right-click the empty space).</li><li>Select <em>Import</em>. Then chose <em>General &gt; Existing Projects into Workspace</em>.</li><li>Browse to the location where you unzipped the downloaded plug-ins. Check the check box in front of all the <code>de.cau.cs.kieler.tutorials.klighd.*</code> projects and press <em>Finish.<
+ of sample code to work with:</p><ol><li><a href="https://github.com/kieler/KLighD/wiki/attachments/wiki-tutorials-klighd.zip" rel="nofollow">Download </a>the zip file with all our prepared tutorial plugins. Unzip the file.</li><li>Open the context menu within the <em>Package-Explorer</em> (on the very left, right-click the empty space).</li><li>Select <em>Import</em>. Then chose <em>General &gt; Existing Projects into Workspace</em>.</li><li>Browse to the location where you unzipped the downloaded plug-ins. Check the check box in front of all the <code>de.cau.cs.kieler.tutorials.klighd.*</code> projects and press <em>Finish.<
 
 ![](attachments/import.png)
 
