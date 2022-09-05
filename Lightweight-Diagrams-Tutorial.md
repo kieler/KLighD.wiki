@@ -34,7 +34,7 @@ During the tutorial, we will cover each topic only briefly, so it is always a go
  Java programmers, you will already know this one, but it's so important
  and helpful that it's worth repeating. The API documentation contains 
 just about everything you need to know about the API provided by Java.
-* <a href="http://help.eclipse.org/juno/index.jsp" rel="nofollow">Eclipse Help System</a> 
+* <a href="https://help.eclipse.org/latest/index.jsp" rel="nofollow">Eclipse Help System</a> 
 Eclipse comes with its own help system that contains a wealth of information. You will be spending most of your time in the <em>Platform Plug-in Developer Guide</em>, which contains the following three important sections:
     * Programmer's Guide:When
  you encounter a new topic, such as SWT or JFace, the Programmer's Guide
@@ -50,8 +50,7 @@ Extension Point Reference lists all extension points of the Eclipse
 framework along with information about what they are and how to use 
 them. Also extremely helpful.
 * <a href="http://wiki.eclipse.org/Main_Page" rel="nofollow">Eclipsepedia</a><br>The official Eclipse Wiki. Contains a wealth of information on Eclipse programming.
-* <a href="http://www.eclipse.org/resources/" rel="nofollow">Eclipse Resources</a><br>Provides forums, tutorials, articles, presentations, etc. on Eclipse and Eclipse-related topics.
-* <a href="https://github.com/eclipse/elk/wiki" rel="nofollow">Eclipse Layout Kernel 👍
+* <a href="https://www.eclipse.org/elk/documentation.html" rel="nofollow">Eclipse Layout Kernel 👍
 ⚠️</a> Documentation
  on how the layout infrastructure works and on how to write your own 
 layout algorithms. This is our project, so if you find that something is
