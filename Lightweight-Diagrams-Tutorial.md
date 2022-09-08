@@ -20,6 +20,7 @@ Before moving on with this tutorial, it is a good idea to familiarize yourself w
 For this tutorial, we need you to have Eclipse installed:
 
 1. Install [Eclipse](http://eclipse.org/downloads). For what we do, we recommend installing the Eclipse Modeling Tools (not Classic, not Java Developers).
+> Note that the current Eclipse 2022-06 release with Modeling Tools is broken and wont install properly, use 2022-03 or possibly some newer release instead.
 2. Install the KIELER KGraph Editing and Visualization for this tutorial.
     1. Go to Help > Install New Software
     2. Use either of our nightly update site at [http://rtsys.informatik.uni-kiel.de/~kieler/updatesite/nightly/](http://rtsys.informatik.uni-kiel.de/%7Ekieler/updatesite/nightly/) or one of the [releases](https://github.com/kieler/KLighD/releases).
