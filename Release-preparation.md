@@ -1,20 +1,25 @@
 Notes on how to prepare a release:
+## Sanity checks
 
 * check out the version that should be the new release on a new local branch named `releases-YYYY-MM-x.y.z`
 * run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z.vyyyymmdd"`
-* make sure that target platform versions and referenced p2 update sites are in sync, like
-https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.targetplatform/de.cau.cs.kieler.klighd.targetplatform.target#L23
+* make sure that target platform versions, referenced p2 update sites, and referenced Maven artifacts are in sync, like
+https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kieler.klighd.targetplatform/de.cau.cs.kieler.klighd.targetplatform.target#L24
 and
-https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.repository/category.xml#L56-L62
+https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kieler.klighd.repository/category.xml#L66-L72
 and
-https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L47-L61
+https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L48-L61
+and **TODO**: add link to main pom with versions
+
 * check version numbers in property definitions of '...klighd.repository/pom.xml', see
-https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L62-L67
+https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L63-L67
 * run a local `mvn clean deploy` build, maybe with `-Dmaven.test.skip=true` in the first place
   * keep in mind that KLighD build is a Tycho build and most of the tests are Tycho Surefire tests that are _not_ run by `mvn test` or `mvn package`, but only with `mvn verify`, `mvn install`, or `mvn deploy`
 * push the release branch to GitHub
 
 * let GitHub actions build the branch and download `KLighD P2 Repository`, alternative use locally build artifacts
+
+## Publish P2 update site
 
 * if all tests are fine, create and push tag named like `release-YYYY-MM-x.y.z`
 * checkout the branch `gh-pages` into a separate repository clone via
@@ -23,14 +28,38 @@ https://github.com/kieler/KLighD/blob/release-2020-03-1.1.0/build/de.cau.cs.kiel
 * create folder `v...` and copy p2 artifacts in there, see previous release artifacts for reference
 * add release folder to `compositeContent.xml` and `compositeArtifacts.xml`, increase value `size` of children, update timestamp e.g. by means of https://www.epochconverter.com/
 * stage, commit, and push changes, check https://github.com/kieler/KLighD/deployments for the successful deployment
-* to be completed here: how to deploy m2 artifacts into compound m2 repo in `./repo/`
-  * download archived artifacts of `./klighd/` (m2) from Jenkins or use locally built artifacts (be consistent with the p2 artifacts)
-  * ...
-  * make sure to avoid any dependency on `edu.umd.cs.piccolo@...-SNAPSHOT`, instead have the required (release) version contained
-  * make sure the root pom doesn't reference any snapshot repos (esp. on Jenkins)
 
+## Deploy m2 artifacts to Maven Central
+(not yet automated)
+Prerequisites for this step (you **will** need to ask Niklas (nre@informatik.uni-kiel.de) or Sascha (sho@informatik.uni-kiel.de) to complete these if you are not one of them): 
+* Install the KIELER GPG **private** key `KIELER <kieler@rtsys.informatik.uni-kiel.de>` on your machine, see [here](https://keyserver.ubuntu.com/pks/lookup?search=0x22228C2E&fingerprint=on&op=index) for the **public** version
+* Have access to publish to Sonatype via the de.cau.cs.kieler domain
+* modify your local file `~/.m2/settings.xml` to contain these entries:
+```
+<settings>
+  <servers>
+    <server>
+      <id>ossrh</id>
+      <username>YOUR SONATYPE USERMANE</username>
+      <password>YOUR (temporary) PASSWORD</password>
+    </server>
+    <server>
+      <id>gpg.passphrase</id>
+      <passphrase>THE GPG KEY PASSPHRASE</passphrase>
+    </server>
+  </servers>
+</settings>
+```
+
+Then, do this:
+* Locally on your machine on the release branch, modify **TODO: add link with line numbers** and comment out the local snapshot distribution repositories and comment in the OSSRH distribution repositories
+* do **not** push these changes
+* to release the artifacts to the staging repository, run this locally on your machine: `mvn clean deploy -P release -DskipTests`
+* Log into the [staging repository](https://s01.oss.sonatype.org/#stagingRepositories) (Sonatype user/pw), check the artifacts and press on "release".
+
+## Spread the word!
 * on https://github.com/kieler/KLighD/releases create a release via `Draft a new release`
-  * provide name and add a link to the `gh-pages`-based online p2 repository
+  * provide name and add a link to the `gh-pages`-based online p2 repository and the new Maven artifacts, e.g. [Sonatype](https://central.sonatype.com/search?smo=true&q=de.cau.cs.kieler.klighd) and [Apache](https://repo.maven.apache.org/maven2/de/cau/cs/kieler/klighd/)
   * upload zipped p2 update site named as `KLighD-vx.y.z.zip` containing the same artifacts pushed to `gh-pages`, taken e.g. from GitHub Actions release branch build
   * add some release notes
-* after the sucessfull release, on the master run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z+1.qualifier"` and push that to origin.
+* after the successful release, on the master run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z+1.qualifier"` and push that to origin.
