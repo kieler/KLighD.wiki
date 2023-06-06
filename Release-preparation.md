@@ -9,7 +9,7 @@ and
 https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kieler.klighd.repository/category.xml#L66-L72
 and
 https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L48-L61
-and **TODO**: add link to main pom with versions
+and https://github.com/kieler/KLighD/blob/a0dc972fc8bc9575cac2dc1c4df6b60f0274c150/pom.xml#L54-L71
 
 * check version numbers in property definitions of '...klighd.repository/pom.xml', see
 https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L63-L67
@@ -52,7 +52,7 @@ Prerequisites for this step (you **will** need to ask Niklas (nre@informatik.uni
 ```
 
 Then, do this:
-* Locally on your machine on the release branch, modify **TODO: add link with line numbers** and comment out the local snapshot distribution repositories and comment in the OSSRH distribution repositories
+* Locally on your machine on the release branch, modify [these lines](https://github.com/kieler/KLighD/blob/a0dc972fc8bc9575cac2dc1c4df6b60f0274c150/pom.xml#L231-L249) and comment out the local snapshot distribution repositories and comment in the OSSRH distribution repositories
 * do **not** push these changes
 * to release the artifacts to the staging repository, run this locally on your machine: `mvn clean deploy -P release -DskipTests`
 * Log into the [staging repository](https://s01.oss.sonatype.org/#stagingRepositories) (Sonatype user/pw), check the artifacts and press on "release".
