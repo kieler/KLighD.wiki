@@ -31,7 +31,7 @@ https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kiel
 
 ## Deploy m2 artifacts to Maven Central
 (not yet automated)
-Prerequisites for this step (you **will** need to ask Niklas (nre@informatik.uni-kiel.de) or Sascha (sho@informatik.uni-kiel.de) to complete these if you are not one of them): 
+Prerequisites for this step (you **will** need to ask Niklas (nre@informatik.uni-kiel.de) or Sascha (sho@informatik.uni-kiel.de) on how to complete these if you are not one of them): 
 * Install the KIELER GPG **private** key `KIELER <kieler@rtsys.informatik.uni-kiel.de>` on your machine, see [here](https://keyserver.ubuntu.com/pks/lookup?search=0x22228C2E&fingerprint=on&op=index) for the **public** version
 * Have access to publish to Sonatype via the de.cau.cs.kieler domain
 * modify your local file `~/.m2/settings.xml` to contain these entries:
