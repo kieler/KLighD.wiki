@@ -6,7 +6,7 @@
 ![](attachments/885216/1048702.png)
 
 The KRendering data structure is used to specify the visual
-representation of a KGraph structure. Therefor an individual KRendering
+representation of a KGraph structure. Therefore an individual KRendering
 gets attached to each KGraph element defining its appearance. A full
 KRendering visualization utilizes three meta models:
 
