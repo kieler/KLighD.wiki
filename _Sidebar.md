@@ -10,6 +10,7 @@
 * [KRendering Notation Model](https://github.com/kieler/KLighD/wiki/The-KRendering-Notation-Model)
 * [KGraph Meta-Model](https://github.com/kieler/KLighD/wiki/KGraph-Meta-Model)
 * [Advanced KGraph Text Tutorial](https://github.com/kieler/KLighD/wiki/KGraph-Text-Tutorial)
+* [Semantic Filtering](https://github.com/kieler/KLighD/wiki/Semantic-Filtering-API)
 
 # For Developers
 
