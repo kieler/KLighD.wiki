@@ -5,7 +5,7 @@
 * [Lightweight Diagrams Tutorial](https://github.com/kieler/KLighD/wiki/Lightweight-Diagrams-Tutorial)
 * [KGraph Text Overview](https://github.com/kieler/KLighD/wiki/KGraph-Text-(KGT))
 
-# For KIELER Users
+# For KLighD Users
 
 * [KRendering Notation Model](https://github.com/kieler/KLighD/wiki/The-KRendering-Notation-Model)
 * [KGraph Meta-Model](https://github.com/kieler/KLighD/wiki/KGraph-Meta-Model)
