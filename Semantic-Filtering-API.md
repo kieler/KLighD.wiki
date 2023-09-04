@@ -1,5 +1,5 @@
 # Semantic Filtering
-- TODO: generic API, construct simple to complex filtering rules for various graph elements, synthesis specifies tags for various graph elements, and can attach rules that client may evaluate
+The semantic filtering API allows for the definition of diagram specific tags and filtering rules that can be used for later filtering and identifying graph elements based on their semantic characteristics. This allows the creation of richer interaction techniques on the client-side rather than relying on purely structural attributes of the different graph elements. Example use cases are filtering of proxy nodes and providing semantic context for structural diagram editing.
 
 # API and Usage
 ## Semantic Filtering Tags
