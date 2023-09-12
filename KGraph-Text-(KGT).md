@@ -3,8 +3,7 @@ KGraph Text (KGT)
 
 The KGraph Text (KGT) project provides a textual syntax and editor for
 specifying KGraphs. While editing the KGraph in the textual editor, we
-provide a visualization of the graph in a [KLighD
-view](https://github.com/kieler/pragmatics/wiki). This project was started with two
+provide a visualization of the graph in a KLighD view. This project was started with two
 use cases in mind:
 
 1.  Unit testing: KGT is a light-weight format that test graphs can be
