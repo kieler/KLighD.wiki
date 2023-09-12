@@ -334,3 +334,6 @@ left to right and top to bottom on the grid.
 You can specify rendering details of KRenderings by adding styles to
 them.  Simply type in ,styles:‘ followed by a list of the desired
 styles. Use the content assist for a hint on which styles are available.
+
+Here is an example:
+![image2012-6-30 11_55_40](https://github.com/kieler/KLighD/assets/47597619/7854cac0-dcc2-4234-a87d-cddc13d4d334)
