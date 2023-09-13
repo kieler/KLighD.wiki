@@ -13,7 +13,8 @@ anymore. This way the Model-View-Controller paradigm (MVC) shall be
 established at the users' front end of modeling tools. Although KLighD
 is intended to address graphical as well as textual transient views, the
 graphical ones are currently in the focus. The automatic arrangement of
-those views (macro layout) is contributed by KIML.
+those views (macro layout) is contributed by [ELK](https://www.github.com/eclipse/elk).
+Next to a classical Eclipse-based implementation of KLighD (this repository), there is also a web-based implementation of KLighD for diagrams in standalone web applications or as part of the VS Code IDE with communication over the [Language Server Protocol](https://microsoft.github.io/language-server-protocol/) using [Sprotty](https://sprotty.org/), for more information on that see [klighd-vscode](https://github.com/kieler/klighd-vscode) and the [LSP part](https://github.com/kieler/KLighD/tree/master/plugins/de.cau.cs.kieler.klighd.lsp) in this repository.
 
 Feel free to watch the following videos illustrating the idea and
 possibilities of transient views of models:
