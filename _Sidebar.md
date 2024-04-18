@@ -14,5 +14,6 @@
 
 # For Developers
 
+* [Adding Diagram Interaction](https://github.com/kieler/KLighD/wiki/Adding-Diagram-Interaction-(on-the-server))
 * [Release Preparation](https://github.com/kieler/KLighD/wiki/Release-preparation)
 * [Legacy C Code to Dataflow](https://github.com/kieler/KLighD/wiki/Legacy-C-Code-to-Dataflow)
