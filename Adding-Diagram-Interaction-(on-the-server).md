@@ -5,5 +5,7 @@ The `RectpackingInteractiveActionHandler` registered via this service interface.
 
 Since the handler needs the [language client](https://github.com/kieler/KLighD/blob/master/plugins/de.cau.cs.kieler.klighd.lsp/src/de/cau/cs/kieler/klighd/lsp/KGraphLanguageClient.xtend) (or a subclass of it) to send something back, a `ILanguageServerExtension` that is an `ILanguageClientProvider` should be implemented and registered as done for the `ISprottyActionHandler` above. The [`RectpackingInteractiveLanguageServerExtension`](https://github.com/kieler/KLighD/blob/master/plugins/de.cau.cs.kieler.klighd.lsp/src/de/cau/cs/kieler/klighd/lsp/interactive/rectpacking/RectpackingInteractiveLanguageServerExtension.xtend) does not implement the client provider, since the client is [manually added in the `LSCreator`](https://github.com/kieler/semantics/blob/52122a1a2bc6cb6c0bda4714f364fa4c9977ccf7/language-server/de.cau.cs.kieler.language.server/src/de/cau/cs/kieler/language/server/LSCreator.xtend#L61-L62).
 
+For more details, it is advised to take a look at the interactive rectpacking implementations linked above.
+
 A short guide how the client part of adding diagram interaction could look like can be found [here](https://github.com/kieler/klighd-vscode/wiki/Adding-Diagram-Interaction).
 
