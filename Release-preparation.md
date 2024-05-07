@@ -58,7 +58,7 @@ Then, do this:
 * Locally on your machine on the release branch, modify [these lines](https://github.com/kieler/KLighD/blob/a0dc972fc8bc9575cac2dc1c4df6b60f0274c150/pom.xml#L231-L249) and comment out the local snapshot distribution repositories and comment in the OSSRH distribution repositories
 * do **not** push these changes
 * to release the artifacts to the staging repository, run this locally on your machine: `mvn clean deploy -P release -DskipTests`
-* Log into the [staging repository](https://s01.oss.sonatype.org/#stagingRepositories) (Sonatype user/pw), check the artifacts and press on "release".
+* Log into the [staging repository](https://s01.oss.sonatype.org/#stagingRepositories) (Sonatype user/pw), check the artifacts and press on "release". For example, all .feature, .test, .targetplatform, and .repository artifacts and the plugins, features, and test folders do not need to be released.
 
 ## Spread the word!
 * on https://github.com/kieler/KLighD/releases create a release via `Draft a new release`
