@@ -206,30 +206,30 @@ do:
 ``` 
 knode n1 {
     properties:
-        de.cau.cs.kieler.sizeConstraint="PORTS NODE_LABELS"
-        de.cau.cs.kieler.nodeLabelPlacement="INSIDE V_TOP H_CENTER"
-        de.cau.cs.kieler.portConstraints=FIXED_SIDE
+        org.eclipse.elk.nodeSize.constraints="PORTS NODE_LABELS"
+        org.eclipse.elk.nodeLabels.placement="INSIDE V_TOP H_CENTER"
+        org.eclipse.elk.portConstraints=FIXED_SIDE
     
     klabel "Node 1"
     
     kport p1 {
         size: width=5 height=5
         properties:
-            de.cau.cs.kieler.portSide=WEST
+            org.eclipse.elk.portSide=WEST
         klabel "West port 1"
     }
     
     kport p2 {
         size: width=5 height=5
         properties:
-            de.cau.cs.kieler.portSide=WEST
+            org.eclipse.elk.portSide=WEST
         klabel "West port 2"
     }
     
     kport p3 {
         size: width=5 height=5
         properties:
-            de.cau.cs.kieler.portSide=EAST
+            org.eclipse.elk.portSide=EAST
         klabel "East port 1"
     }
 }
@@ -241,7 +241,7 @@ instance, which layout algorithm to use). In that case, simply include a
 
 ``` 
 properties:
-    de.cau.cs.kieler.algorithm="de.cau.cs.kieler.klay.tree"
+    org.eclipse.elk.algorithm="mrtree"
  
 knode n1 {
     size: width=50 height=50
@@ -266,16 +266,16 @@ the KGT format.
 
 ``` 
 properties:
-    de.cau.cs.kieler.edgeRouting=ORTHOGONAL
-    de.cau.cs.kieler.direction=DOWN
-    de.cau.cs.kieler.separateConnComp=FALSE
+    org.eclipse.elk.edgeRouting=ORTHOGONAL
+    org.eclipse.elk.direction=DOWN
+    org.eclipse.elk.separateConnectedComponents=FALSE
 
 // The node label of N1 is placed outside. Edges connect directly to
 // the node, without any ports in between
 knode N1 {
     properties:
-        de.cau.cs.kieler.nodeLabelPlacement="OUTSIDE H_LEFT V_TOP"
-        de.cau.cs.kieler.sizeConstraint="NODE_LABELS PORTS"
+        org.eclipse.elk.nodeLabels.placement="OUTSIDE H_LEFT V_TOP"
+        org.eclipse.elk.nodeSize.constraints="NODE_LABELS PORTS"
     klabel "N1"
     
     kedge (-> N2)
@@ -285,9 +285,9 @@ knode N1 {
 // constraints also take a default minimum size into account
 knode N2 {
     properties:
-        de.cau.cs.kieler.nodeLabelPlacement="OUTSIDE H_LEFT V_TOP"
-        de.cau.cs.kieler.sizeConstraint="MINIMUM_SIZE NODE_LABELS PORTS"
-        de.cau.cs.kieler.sizeOptions=DEFAULT_MINIMUM_SIZE
+        org.eclipse.elk.nodeLabels.placement="OUTSIDE H_LEFT V_TOP"
+        org.eclipse.elk.nodeSize.constraints="MINIMUM_SIZE NODE_LABELS PORTS"
+        org.eclipse.elk.nodeSize.options=DEFAULT_MINIMUM_SIZE
     klabel "N2"
     
     kedge (-> N3:N3Port)
@@ -298,9 +298,9 @@ knode N2 {
 // algorithm uses the default node placement algorithm
 knode N3 {
     properties:
-        de.cau.cs.kieler.edgeRouting=ORTHOGONAL
-        de.cau.cs.kieler.direction=DOWN
-        de.cau.cs.kieler.nodeLabelPlacement="OUTSIDE H_CENTER V_BOTTOM"
+        org.eclipse.elk.edgeRouting=ORTHOGONAL
+        org.eclipse.elk.direction=DOWN
+        org.eclipse.elk.nodeLabels.placement="OUTSIDE H_CENTER V_BOTTOM"
     klabel "N3"
     
     kport N3Port {
@@ -312,7 +312,7 @@ knode N3 {
     knode N31 {
         size: width=80 height=30
         properties:
-            de.cau.cs.kieler.nodeLabelPlacement="INSIDE H_CENTER V_CENTER"
+            org.eclipse.elk.nodeLabels.placement="INSIDE H_CENTER V_CENTER"
         klabel "N31"
         
         kedge (-> N32)
@@ -322,14 +322,14 @@ knode N3 {
     knode N32 {
         size: width=80 height=30
         properties:
-            de.cau.cs.kieler.nodeLabelPlacement="INSIDE H_CENTER V_CENTER"
+            org.eclipse.elk.nodeLabels.placement="INSIDE H_CENTER V_CENTER"
         klabel "N32"
     }
     
     knode N33 {
         size: width=80 height=30
         properties:
-            de.cau.cs.kieler.nodeLabelPlacement="INSIDE H_CENTER V_CENTER"
+            org.eclipse.elk.nodeLabels.placement="INSIDE H_CENTER V_CENTER"
         klabel "N33"
     }
 }
@@ -338,10 +338,10 @@ knode N3 {
 // algorithm uses the linear segments algorithm for node placement
 knode N4 {
     properties:
-        de.cau.cs.kieler.edgeRouting=ORTHOGONAL
-        de.cau.cs.kieler.direction=DOWN
-        de.cau.cs.kieler.klay.layered.nodePlace=LINEAR_SEGMENTS
-        de.cau.cs.kieler.nodeLabelPlacement="OUTSIDE H_CENTER V_BOTTOM"
+        org.eclipse.elk.edgeRouting=ORTHOGONAL
+        org.eclipse.elk.direction=DOWN
+        org.eclipse.elk.layered.nodePlacement.strategy=LINEAR_SEGMENTS
+        org.eclipse.elk.nodeLabels.placement="OUTSIDE H_CENTER V_BOTTOM"
     klabel "N4"
     
     kport N4Port {
@@ -352,7 +352,7 @@ knode N4 {
     knode N41 {
         size: width=80 height=30
         properties:
-            de.cau.cs.kieler.nodeLabelPlacement="INSIDE H_CENTER V_CENTER"
+            org.eclipse.elk.nodeLabels.placement="INSIDE H_CENTER V_CENTER"
         klabel "N41"
         
         kedge (-> N42)
@@ -362,14 +362,14 @@ knode N4 {
     knode N42 {
         size: width=80 height=30
         properties:
-            de.cau.cs.kieler.nodeLabelPlacement="INSIDE H_CENTER V_CENTER"
+            org.eclipse.elk.nodeLabels.placement="INSIDE H_CENTER V_CENTER"
         klabel "N42"
     }
     
     knode N43 {
         size: width=80 height=30
         properties:
-            de.cau.cs.kieler.nodeLabelPlacement="INSIDE H_CENTER V_CENTER"
+            org.eclipse.elk.nodeLabels.placement="INSIDE H_CENTER V_CENTER"
         klabel "N43"
     }
 } 
