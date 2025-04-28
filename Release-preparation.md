@@ -3,7 +3,7 @@ Notes on how to prepare a release:
 
 * check out the version that should be the new release on a new local branch named `releases-YYYY-MM-x.y.z`
 * run `mvn org.eclipse.tycho:tycho-versions-plugin:set-version -DnewVersion="x.y.z.vyyyymmdd"`
-* if this fails, maybe try to use a specific version of the tycho-versions-plugin, e.g. `tycho-versions-plugin:2.7.3:set-version`.
+* if this fails, maybe try to use a specific version of the tycho-versions-plugin, e.g. `tycho-versions-plugin:4.0.12:set-version`.
 * This will not catch all occurrences, to find remaining unchanged version numbers, try some `grep "x\.y\.z\.qualifier" -r .` and `grep "x\.y\.z\-SNAPSHOT" -r .`
 * make sure that target platform versions, referenced p2 update sites, and referenced Maven artifacts are in sync, like
 https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kieler.klighd.targetplatform/de.cau.cs.kieler.klighd.targetplatform.target#L24
