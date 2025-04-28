@@ -46,8 +46,8 @@ Prerequisites for this step (you **will** need to ask Niklas (nre@informatik.uni
   <servers>
     <server>
       <id>ossrh</id>
-      <username>YOUR SONATYPE USERMANE</username>
-      <password>YOUR (temporary) PASSWORD</password>
+      <username>YOUR SONATYPE TOKEN USERMANE</username>
+      <password>YOUR TOKEN PASSWORD</password>
     </server>
     <server>
       <id>gpg.passphrase</id>
