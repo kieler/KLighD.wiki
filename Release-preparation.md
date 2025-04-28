@@ -18,6 +18,9 @@ https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kiel
 * also check other occurrences of "nightly" with grep (e.g. category.xml). To check that everything is adjusted as in previous releases see [this commit](https://github.com/kieler/KLighD/compare/master...releases-2024-04-3.0.1).
 * run a local `mvn clean deploy` build, maybe with `-Dmaven.test.skip=true` in the first place
   * keep in mind that KLighD build is a Tycho build and most of the tests are Tycho Surefire tests that are _not_ run by `mvn test` or `mvn package`, but only with `mvn verify`, `mvn install`, or `mvn deploy`
+* test the p2 artifacts (install in a clean eclipse installation)
+* test the maven artifacts (using [this thing](https://github.com/NiklasRentzCAU/klighd-user/tree/main) updated to fit the new release in the pom.xml)
+
 * push the release branch to GitHub
 
 * let GitHub actions build the branch and download `KLighD P2 Repository`, alternative use locally build artifacts
