@@ -15,7 +15,7 @@ and https://github.com/kieler/KLighD/blob/a0dc972fc8bc9575cac2dc1c4df6b60f0274c1
 
 * check version numbers in property definitions of '...klighd.repository/pom.xml', see
 https://github.com/kieler/KLighD/blob/release-2022-07-2.2.0/build/de.cau.cs.kieler.klighd.repository/pom.xml#L63-L67
-* also check other occurrences of "nightly" with grep (e.g. category.xml)
+* also check other occurrences of "nightly" with grep (e.g. category.xml). To check that everything is adjusted as in previous releases see [this commit](https://github.com/kieler/KLighD/compare/master...releases-2024-04-3.0.1).
 * run a local `mvn clean deploy` build, maybe with `-Dmaven.test.skip=true` in the first place
   * keep in mind that KLighD build is a Tycho build and most of the tests are Tycho Surefire tests that are _not_ run by `mvn test` or `mvn package`, but only with `mvn verify`, `mvn install`, or `mvn deploy`
 * push the release branch to GitHub
